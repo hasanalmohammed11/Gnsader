@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSADER RP - Download Page</title>
+    <style>
+        /* إعادة ضبط CSS */
+        body, h1, h2, p, a, div {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            outline: 0;
+            vertical-align: baseline;
+            background: transparent;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        /* الحاوية الرئيسية - تم تعيين الصورة img1.png كخلفية */
+        #main-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-image: url('img1.png'); /* <--- خلفية الصفحة باسم img1.png */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 40px 0;
+        }
+
+        /* الطبقة العلوية لعناصر الواجهة */
+        #content-wrapper {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* حاوية الشخصية */
+        #character-container {
+            position: absolute;
+            top: 15%;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+            width: 70%;
+            display: flex;
+            justify-content: center;
+        }
+        
+        #character-image {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* الشعار */
+        #logo-container {
+            margin-top: 20px;
+            text-align: center;
+            z-index: 2;
+        }
+        
+        #logo-image {
+            width: 110px;
+        }
+
+        /* زر التحميل الرئيسي */
+        #main-download-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 180px;
+            width: 90%;
+            height: 60px;
+            background-color: rgba(138, 43, 226, 0.75);
+            border: 2px solid rgba(138, 43, 226, 1);
+            border-radius: 6px;
+            color: #000;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            direction: rtl;
+            z-index: 2;
+        }
+
+        /* أيقونات التواصل الاجتماعي */
+        #social-icons-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+            z-index: 2;
+            width: 90%;
+        }
+        
+        .social-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-size: cover;
+            background-position: center;
+            margin: 0 6px;
+            cursor: pointer;
+        }
+        
+        #social-instagram { background-image: url('social_instagram.png'); }
+        #social-tiktok { background-image: url('social_tiktok.png'); }
+        #social-discord { background-image: url('social_discord.png'); }
+        #social-youtube { background-image: url('social_youtube.png'); }
+
+        /* زر الشراء/العروض */
+        #shop-button-container {
+            margin-top: 25px;
+            width: 90%;
+            z-index: 2;
+        }
+        
+        #shop-button {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 52px;
+            background: linear-gradient(to right, #e91e63, #d81b60);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: white;
+            padding: 0 15px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            direction: rtl;
+        }
+        
+        #shop-text {
+            flex-grow: 1;
+            text-align: right;
+        }
+        
+        #shop-icon {
+            width: 26px;
+            margin-right: 10px;
+        }
+
+        /* نص الحالة */
+        #status-text-container {
+            margin-top: 15px;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: bold;
+            text-align: center;
+            z-index: 2;
+            direction: rtl;
+            text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.8);
+        }
+
+        /* أزرار التحميل السفلي (Android & App Store) */
+        #app-stores-container {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            width: 90%;
+            z-index: 2;
+        }
+        
+        .store-button {
+            width: 48%;
+        }
+        
+        .store-button img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Container الرئيسي للخلفية -->
+    <div id="main-container">
+
+        <!-- صورة الشخصية -->
+        <div id="character-container">
+           
+        </div>
+
+        <!-- العناصر الأمامية -->
+        <div id="content-wrapper">
+            
+            <!-- الشعار -->
+            <div id="logo-container">
+                
+            </div>
+
+            <!-- زر التحميل الرئيسي -->
+            <a href="gnsader.apk" download="gnsader.apk" id="main-download-button">
+                <span>تحميل .APK</span>
+            </a>
+
+            <!-- أيقونات التواصل الاجتماعي -->
+            <div id="social-icons-container">
+                <a href="#" class="social-icon" id="social-instagram"></a>
+                <a href="#" class="social-icon" id="social-tiktok"></a>
+                <a href="#" class="social-icon" id="social-discord"></a>
+                <a href="#" class="social-icon" id="social-youtube"></a>
+            </div>
+
+            <!-- زر الشراء -->
+            <div id="shop-button-container">
+                <a href="#" id="shop-button">
+                    <span id="shop-text">شراء العروض أو الشحن</span>
+                    <img src="cart_icon.png" alt="Cart Icon" id="shop-icon">
+                </a>
+            </div>
+
+            <!-- نص غير متوفر حالياً -->
+            <div id="status-text-container">
+                <p>غير متوفر حالياً</p>
+            </div>
+
+            <!-- أزرار الأندرويد والآيفون -->
+            <div id="app-stores-container">
+                <a href="#" class="store-button" id="android-store">
+                    <img src="button_android.png" alt="Download on Android">
+                </a>
+                <a href="#" class="store-button" id="apple-store">
+                    <img src="button_appstore.png" alt="Download on App Store">
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
